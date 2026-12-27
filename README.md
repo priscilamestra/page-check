@@ -1,12 +1,6 @@
 # Page Check
 
-![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white)
-![uv](https://img.shields.io/badge/uv-Package%20Management-DE5FE9?style=flat-square&logo=uv&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-Local%20API-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Beautiful Soup](https://img.shields.io/badge/Beautiful%20Soup-HTML%20Parsing-59666C?style=flat-square)
-![Streamlit](https://img.shields.io/badge/Streamlit-Report%20UI-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-Browser%20Evidence-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-Local%20History-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white) ![uv](https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=black) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-59666C?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 Page Check turns a public landing-page URL into an evidence-backed audit of technical SEO, content relevance, internal links, navigation, accessibility signals, design checks, and responsive rendering.
 
